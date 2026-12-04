@@ -4,7 +4,7 @@
 
 Сравните электромобили и гибриды в России. Проверьте цены в рублях, паспортный и зимний запас хода, продажи, дилеров и сборы при ввозе. Ответы на русском со ссылками на источники и страницы каталога.
 
-**In English.** Compare electric cars and plug-in hybrids in Russia. Look up prices in roubles, rated and winter range, sales, dealers and import fees. Answers are in Russian and link to the catalog with sources. The server is public: no sign-in, no API key, rate-limited per address.
+**In English.** Compare electric cars and plug-in hybrids in Russia. Look up prices in roubles, rated and winter range, sales, dealers and import fees. Answers are in Russian and link to the catalog with sources. The server is public: no sign-in, no API key, rate-limited per address. Why it matters beyond Russia: Russia is one of the largest markets where Chinese electric car brands (Zeekr, Li Auto, Voyah, Avatr, Moskvich and others) sell side by side through official dealers and parallel import, in a cold climate. The catalog gives analysts, journalists, exporters and agents that compare these models across markets one sourced reference: real retail prices, winter range, sales by month and the import rules that shape them.
 
 - **MCP** `https://electroatlas.ru/mcp` (Streamable HTTP). No sign-in or API key. Some tools submit data, see "What a call sends".
 - **MCP Registry** `ru.electroatlas/catalog` · `1.6.0`
